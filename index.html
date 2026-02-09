@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Generador de contraseñas aleatorias</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <section>
+      <div class="caja">
+        <h1 class="encabezado">Password Generator</h1>
+        <input type="text" class="password" readonly />
+        <button class="btn" id="copiar">📋</button>
+        <p class="parrafo">
+          Password length<input
+            type="number"
+            value="6"
+            min="6"
+            max="20"
+            class="length"
+            onkeydown="return false;"
+          />
+        </p>
+        <form class="opciones">
+          <p class="parrafo">
+            Include uppercase letters <input type="checkbox" id="mayusculas" />
+          </p>
+          <p class="parrafo">
+            Include lowercase letters <input type="checkbox" id="minusculas" />
+          </p>
+          <p class="parrafo">
+            Include numbers <input type="checkbox" id="numeros" />
+          </p>
+          <p class="parrafo">
+            Include symbols <input type="checkbox" id="simbolos" />
+          </p>
+        </form>
+        <button class="btn" id="generar">Generate password</button>
+      </div>
+    </section>
+    <script src="js/index.js"></script>
+  </body>
+</html>
